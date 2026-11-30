@@ -15,6 +15,22 @@ defined( 'ABSPATH' ) || exit;
 final class Format {
 
 	/**
+	 * Order number of a repeated delivery: Dalli does not accept a number twice, so the attempt is appended.
+	 *
+	 * @param string $number  Sanitized order number.
+	 * @param int    $attempt Delivery attempt, 1 for the first one.
+	 * @return string At most 50 characters.
+	 */
+	public static function attempt_number( string $number, int $attempt ): string {
+		if ( $attempt < 2 ) {
+			return $number;
+		}
+		$suffix = '-' . $attempt;
+		$length = 50 - strlen( $suffix );
+		return ( function_exists( 'mb_substr' ) ? mb_substr( $number, 0, $length, 'UTF-8' ) : substr( $number, 0, $length ) ) . $suffix;
+	}
+
+	/**
 	 * Build a Dalli-safe order number: 2-50 chars of Latin/Cyrillic letters, digits, "_" and "-".
 	 *
 	 * @param string $number   Original number (e.g. the WooCommerce order number).

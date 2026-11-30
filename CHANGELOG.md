@@ -3,6 +3,11 @@
 All notable changes to this project are documented in this file. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project adheres to [Semantic Versioning](https://semver.org/).
 
+## [1.4.0] - 2026-11-30
+
+### Added
+- "Create a new delivery" on the order screen after a cancellation (Dalli reports it as cancelled or returned, or accepted the cancellation request): the previous tracking number is kept in the order notes and meta, the date and interval can be changed, and the order is sent again with the attempt appended to its number.
+
 ## [1.3.0] - 2026-11-30
 
 ### Added

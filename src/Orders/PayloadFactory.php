@@ -154,7 +154,8 @@ class PayloadFactory {
 		 * @param string    $number Number.
 		 * @param \WC_Order $order  Order.
 		 */
-		return Format::order_number( (string) apply_filters( 'dalli_delivery_order_number', $number, $order ), 'wc-' . $order->get_id() );
+		$number = Format::order_number( (string) apply_filters( 'dalli_delivery_order_number', $number, $order ), 'wc-' . $order->get_id() );
+		return Format::attempt_number( $number, (int) $order->get_meta( OrderData::META_ATTEMPT ) );
 	}
 
 	/**

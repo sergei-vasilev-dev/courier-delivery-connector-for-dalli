@@ -95,7 +95,7 @@ class ScheduleEditor {
 			return;
 		}
 		if ( OrderData::is_sent( $order ) ) {
-			echo '<p class="description">' . esc_html__( 'The order is already with Dalli: to change the delivery time, contact Dalli.', 'kurvio-courier-connector-for-dalli' ) . '</p>';
+			echo '<p class="description">' . esc_html__( 'The order is already with Dalli: to change the delivery time, cancel the delivery and create a new one, or contact Dalli.', 'kurvio-courier-connector-for-dalli' ) . '</p>';
 			return;
 		}
 

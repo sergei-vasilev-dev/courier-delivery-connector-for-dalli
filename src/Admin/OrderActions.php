@@ -185,6 +185,11 @@ class OrderActions {
 				$this->flash( $result['message'], $result['ok'] ? 'success' : 'error' );
 				break;
 
+			case 'reopen':
+				$result = $this->sync->reopen( $order );
+				$this->flash( $result['message'], $result['ok'] ? 'success' : 'error' );
+				break;
+
 			case 'refresh':
 				if ( $this->status_sync->sync_order( $order ) ) {
 					$this->flash( __( 'Delivery status refreshed.', 'kurvio-courier-connector-for-dalli' ), 'success' );

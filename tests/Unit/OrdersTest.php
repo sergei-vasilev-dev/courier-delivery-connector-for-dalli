@@ -9,7 +9,9 @@ namespace DalliDelivery\Tests\Unit;
 
 use DalliDelivery\Orders\AmountPlanner;
 use DalliDelivery\Orders\ItemPlanner;
+use DalliDelivery\Orders\OrderData;
 use DalliDelivery\Orders\StatusMapper;
+use DalliDelivery\Support\Format;
 use DalliDelivery\Tests\TestCase;
 
 class OrdersTest extends TestCase {
@@ -130,5 +132,37 @@ class OrdersTest extends TestCase {
 			),
 			$map
 		);
+	}
+
+	private function sent_order( string $status, string $cancel_sent = '' ) {
+		$order = \Mockery::mock( 'WC_Order' );
+		$meta  = array(
+			'_dalli_barcode'             => 'A1',
+			'_dalli_status'              => $status,
+			'_dalli_cancel_requested_at' => $cancel_sent,
+		);
+		$order->shouldReceive( 'get_meta' )->andReturnUsing(
+			static function ( $key ) use ( $meta ) {
+				return $meta[ $key ] ?? '';
+			}
+		);
+		return $order;
+	}
+
+	public function test_resend_needs_a_cancelled_delivery(): void {
+		$this->assertTrue( OrderData::can_resend( $this->sent_order( 'CANCELED' ) ) );
+		$this->assertTrue( OrderData::can_resend( $this->sent_order( 'RETURNED' ) ) );
+		$this->assertTrue( OrderData::can_resend( $this->sent_order( 'NEW', '1' ) ) );
+		$this->assertFalse( OrderData::can_resend( $this->sent_order( 'NEW' ) ) );
+		$this->assertFalse( OrderData::can_resend( $this->sent_order( 'DELIVERY', '1' ) ) );
+		$this->assertFalse( OrderData::can_resend( $this->sent_order( 'COMPLETE', '1' ) ) );
+	}
+
+	public function test_repeated_delivery_gets_a_new_number(): void {
+		$this->assertSame( '1031', Format::attempt_number( '1031', 0 ) );
+		$this->assertSame( '1031-2', Format::attempt_number( '1031', 2 ) );
+		$long = Format::attempt_number( str_repeat( '7', 50 ), 12 );
+		$this->assertSame( 50, strlen( $long ) );
+		$this->assertStringEndsWith( '-12', $long );
 	}
 }

@@ -145,6 +145,14 @@ class OrderMetabox {
 				);
 			}
 		}
+		if ( OrderData::can_resend( $order ) ) {
+			printf(
+				'<a class="button button-primary" href="%1$s" onclick="return confirm(%3$s);">%2$s</a>',
+				esc_url( OrderActions::action_url( $order, 'reopen' ) ),
+				esc_html__( 'Create a new delivery', 'kurvio-courier-connector-for-dalli' ),
+				esc_attr( (string) wp_json_encode( __( 'Make sure Dalli has cancelled the previous delivery, otherwise the parcel may be delivered twice. Continue?', 'kurvio-courier-connector-for-dalli' ) ) )
+			);
+		}
 		echo '</p>';
 		if ( OrderData::is_sent( $order ) ) {
 			echo '<p class="description">' . esc_html__( 'Dalli only returns stickers for orders sent today.', 'kurvio-courier-connector-for-dalli' ) . '</p>';

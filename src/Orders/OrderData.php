@@ -33,6 +33,9 @@ final class OrderData {
 	public const META_SENT_AT        = '_dalli_sent_at';
 	public const META_SYNCED_AT      = '_dalli_synced_at';
 	public const META_ERROR          = '_dalli_error';
+	public const META_CANCEL_SENT    = '_dalli_cancel_requested_at';
+	public const META_ATTEMPT        = '_dalli_attempt';
+	public const META_PREVIOUS       = '_dalli_previous';
 
 	/**
 	 * The Dalli shipping line item of an order.
@@ -164,6 +167,25 @@ final class OrderData {
 			&& isset( $delivery['service'] )
 			&& Catalog::supports_cancel( (int) $delivery['service'] )
 			&& ! in_array( self::status( $order ), array( 'COMPLETE', 'PARTIALLY', 'CANCELED', 'RETURNED', 'DELIVERY' ), true );
+	}
+
+	/**
+	 * Whether the delivery was cancelled, so that a new one may be created for the same order: Dalli reports
+	 * it as cancelled or returned, or Dalli accepted a cancellation request and nothing was delivered since.
+	 *
+	 * @param \WC_Order $order Order.
+	 * @return bool
+	 */
+	public static function can_resend( \WC_Order $order ): bool {
+		if ( ! self::is_sent( $order ) ) {
+			return false;
+		}
+		$status = self::status( $order );
+		if ( in_array( $status, array( 'CANCELED', 'RETURNED' ), true ) ) {
+			return true;
+		}
+		return '' !== (string) $order->get_meta( self::META_CANCEL_SENT )
+			&& ! in_array( $status, array( 'DELIVERY', 'COURIERDELIVERED', 'COURIERPARTIALLY', 'COMPLETE', 'PARTIALLY' ), true );
 	}
 
 	/**

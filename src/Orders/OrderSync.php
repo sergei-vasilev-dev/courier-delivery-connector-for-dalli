@@ -245,6 +245,7 @@ class OrderSync {
 		}
 
 		if ( $result['ok'] ) {
+			$order->update_meta_data( OrderData::META_CANCEL_SENT, (string) time() );
 			$order->add_order_note( __( 'Delivery cancelled in Dalli. The status will change after Dalli processes the request.', 'kurvio-courier-connector-for-dalli' ) );
 			$order->save();
 			if ( function_exists( 'as_schedule_single_action' ) ) {
@@ -254,6 +255,64 @@ class OrderSync {
 		return array(
 			'ok'      => $result['ok'],
 			'message' => $result['message'],
+		);
+	}
+
+	/**
+	 * Forget a cancelled delivery so that the order can be edited and sent to Dalli again under a new number.
+	 *
+	 * @param \WC_Order $order Order.
+	 * @return array{ok:bool,message:string}
+	 */
+	public function reopen( \WC_Order $order ): array {
+		if ( ! OrderData::can_resend( $order ) ) {
+			return array(
+				'ok'      => false,
+				'message' => __( 'A new delivery can only be created after the previous one is cancelled in Dalli.', 'kurvio-courier-connector-for-dalli' ),
+			);
+		}
+
+		$barcode    = OrderData::barcode( $order );
+		$previous   = $order->get_meta( OrderData::META_PREVIOUS );
+		$previous   = is_array( $previous ) ? $previous : array();
+		$previous[] = array(
+			'number'  => (string) $order->get_meta( OrderData::META_NUMBER ),
+			'barcode' => $barcode,
+			'status'  => OrderData::status( $order ),
+			'closed'  => time(),
+		);
+
+		foreach ( array(
+			OrderData::META_NUMBER,
+			OrderData::META_BARCODE,
+			OrderData::META_STATUS,
+			OrderData::META_STATUS_TITLE,
+			OrderData::META_STATUS_TIME,
+			OrderData::META_STATUS_HISTORY,
+			OrderData::META_STATUS_FINAL,
+			OrderData::META_COURIER,
+			OrderData::META_SENT_AT,
+			OrderData::META_SYNCED_AT,
+			OrderData::META_ERROR,
+			OrderData::META_CANCEL_SENT,
+		) as $key ) {
+			$order->delete_meta_data( $key );
+		}
+		$order->update_meta_data( OrderData::META_PREVIOUS, $previous );
+		// The first delivery is attempt 1; the number of every next one gets the attempt as a suffix.
+		$order->update_meta_data( OrderData::META_ATTEMPT, (string) ( count( $previous ) + 1 ) );
+
+		$message = sprintf(
+			/* translators: %s: Dalli barcode of the cancelled delivery */
+			__( 'The cancelled Dalli delivery %s is closed. The order can be sent to Dalli again.', 'kurvio-courier-connector-for-dalli' ),
+			$barcode
+		);
+		$order->add_order_note( $message );
+		$order->save();
+
+		return array(
+			'ok'      => true,
+			'message' => $message,
 		);
 	}
 

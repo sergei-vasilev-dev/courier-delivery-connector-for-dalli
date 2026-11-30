@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: Kurvio Courier Connector for Dalli 1.0.0\n"
 "Report-Msgid-Bugs-To: https://github.com/sergei-vasilev-dev/courier-delivery-"
 "connector-for-dalli/issues\n"
-"POT-Creation-Date: 2026-11-30T12:01:03+00:00\n"
+"POT-Creation-Date: 2026-11-30T12:24:59+00:00\n"
 "PO-Revision-Date: 2026-11-12 20:30+0000\n"
 "Last-Translator: Sergey Vasilev\n"
 "Language-Team: Russian\n"
@@ -51,7 +51,7 @@ msgstr "Sergey Vasilev"
 msgid "https://github.com/sergei-vasilev-dev"
 msgstr "https://github.com/sergei-vasilev-dev"
 
-#: src/Admin/OrderActions.php:163 src/Admin/OrderActions.php:218
+#: src/Admin/OrderActions.php:163 src/Admin/OrderActions.php:223
 #: src/Admin/SettingsPage.php:738 src/Admin/ToolsPage.php:81
 msgid "You are not allowed to do this."
 msgstr "У вас нет прав на это действие."
@@ -72,21 +72,21 @@ msgstr "Заказ отправлен в Dalli. Номер для отслежи
 msgid "Dalli rejected the order: %s"
 msgstr "Dalli отклонила заказ: %s"
 
-#: src/Admin/OrderActions.php:190
+#: src/Admin/OrderActions.php:195
 msgid "Delivery status refreshed."
 msgstr "Статус доставки обновлён."
 
-#: src/Admin/OrderActions.php:192
+#: src/Admin/OrderActions.php:197
 msgid "Could not refresh the delivery status. See the Dalli log for details."
 msgstr ""
 "Не удалось обновить статус доставки. Подробности смотрите в журнале Dalli."
 
-#: src/Admin/OrderActions.php:199 src/Orders/OrderSync.php:234
+#: src/Admin/OrderActions.php:204 src/Orders/OrderSync.php:234
 msgid "The order has not been sent to Dalli."
 msgstr "Заказ не был отправлен в Dalli."
 
 #. translators: %s: error message
-#: src/Admin/OrderActions.php:244
+#: src/Admin/OrderActions.php:249
 #, php-format
 msgid ""
 "Could not get the stickers: %s Dalli only returns stickers for orders sent "
@@ -95,16 +95,16 @@ msgstr ""
 "Не удалось получить наклейки: %s Dalli выдаёт наклейки только для заказов, "
 "отправленных сегодня."
 
-#: src/Admin/OrderActions.php:279 src/Admin/OrderMetabox.php:135
+#: src/Admin/OrderActions.php:284 src/Admin/OrderMetabox.php:135
 msgid "Send to Dalli"
 msgstr "Отправить в Dalli"
 
-#: src/Admin/OrderActions.php:280
+#: src/Admin/OrderActions.php:285
 msgid "Print Dalli stickers"
 msgstr "Печать наклеек Dalli"
 
 #. translators: 1: number of orders sent, 2: number of failures
-#: src/Admin/OrderActions.php:314
+#: src/Admin/OrderActions.php:319
 #, php-format
 msgid ""
 "Dalli: %1$d order(s) sent, %2$d failed. Failures are listed in the order "
@@ -113,7 +113,7 @@ msgstr ""
 "Dalli: отправлено заказов — %1$d, с ошибкой — %2$d. Ошибки указаны в "
 "примечаниях к заказам."
 
-#: src/Admin/OrderActions.php:331
+#: src/Admin/OrderActions.php:336
 msgid "None of the selected orders has been sent to Dalli."
 msgstr "Ни один из выбранных заказов не был отправлен в Dalli."
 
@@ -154,25 +154,35 @@ msgstr "Отменить в Dalli"
 msgid "Cancel this delivery in Dalli?"
 msgstr "Отменить эту доставку в Dalli?"
 
-#: src/Admin/OrderMetabox.php:150
+#: src/Admin/OrderMetabox.php:152
+msgid "Create a new delivery"
+msgstr "Оформить доставку заново"
+
+#: src/Admin/OrderMetabox.php:153
+msgid ""
+"Make sure Dalli has cancelled the previous delivery, otherwise the parcel "
+"may be delivered twice. Continue?"
+msgstr "Убедитесь, что Dalli отменил предыдущую доставку, иначе посылку могут доставить дважды. Продолжить?"
+
+#: src/Admin/OrderMetabox.php:158
 msgid "Dalli only returns stickers for orders sent today."
 msgstr "Dalli выдаёт наклейки только для заказов, отправленных сегодня."
 
-#: src/Admin/OrderMetabox.php:165 src/Admin/OrderMetabox.php:169
+#: src/Admin/OrderMetabox.php:173 src/Admin/OrderMetabox.php:177
 #: src/Admin/SettingsPage.php:74 src/Admin/ToolsPage.php:67
 #: src/Domain/Catalog.php:48
 msgid "Dalli"
 msgstr "Dalli"
 
-#: src/Admin/OrderMetabox.php:218
+#: src/Admin/OrderMetabox.php:226
 msgid "Not sent"
 msgstr "Не отправлен"
 
 #: src/Admin/ScheduleEditor.php:98
 msgid ""
-"The order is already with Dalli: to change the delivery time, contact Dalli."
-msgstr ""
-"Заказ уже передан в Dalli: чтобы перенести доставку, свяжитесь с Dalli."
+"The order is already with Dalli: to change the delivery time, cancel the "
+"delivery and create a new one, or contact Dalli."
+msgstr "Заказ уже передан в Dalli: чтобы изменить время, отмените доставку и оформите её заново или свяжитесь с Dalli."
 
 #: src/Admin/ScheduleEditor.php:107
 msgid "Change delivery date and time"
@@ -574,7 +584,7 @@ msgstr ""
 "Покупатель обязан выбрать дату и время доставки (без варианта «как можно "
 "скорее»)"
 
-#: src/Admin/SettingsPage.php:452 src/Orders/OrderData.php:195
+#: src/Admin/SettingsPage.php:452 src/Orders/OrderData.php:217
 msgid "Delivery interval"
 msgstr "Интервал доставки"
 
@@ -906,7 +916,7 @@ msgid "Magnit"
 msgstr "Магнит"
 
 #: src/Domain/Catalog.php:75 src/Frontend/Checkout.php:88
-#: src/Orders/OrderData.php:187
+#: src/Orders/OrderData.php:209
 msgid "Pickup point"
 msgstr "Пункт выдачи"
 
@@ -1216,25 +1226,25 @@ msgstr ""
 "Выбранный пункт выдачи не принимает наличные. Выберите другой способ оплаты "
 "или другой пункт выдачи."
 
-#: src/Orders/OrderData.php:183
+#: src/Orders/OrderData.php:205
 msgid "Carrier"
 msgstr "Перевозчик"
 
-#: src/Orders/OrderData.php:189
+#: src/Orders/OrderData.php:211
 msgid "Opening hours"
 msgstr "Режим работы"
 
 #. translators: 1: date, 2: start time, 3: end time
-#: src/Orders/OrderData.php:197
+#: src/Orders/OrderData.php:219
 #, php-format
 msgid "%1$s, %2$s–%3$s"
 msgstr "%1$s, %2$s–%3$s"
 
-#: src/Orders/OrderData.php:206
+#: src/Orders/OrderData.php:228
 msgid "Tracking number"
 msgstr "Номер для отслеживания"
 
-#: src/Orders/OrderData.php:209
+#: src/Orders/OrderData.php:231
 msgid "Delivery status"
 msgstr "Статус доставки"
 
@@ -1250,15 +1260,29 @@ msgstr "Заказ уже отправлен в Dalli."
 msgid "Dalli did not return a barcode."
 msgstr "Dalli не вернула штрихкод."
 
-#: src/Orders/OrderSync.php:248
+#: src/Orders/OrderSync.php:249
 msgid ""
 "Delivery cancelled in Dalli. The status will change after Dalli processes "
 "the request."
 msgstr ""
 "Доставка отменена в Dalli. Статус изменится после обработки запроса в Dalli."
 
+#: src/Orders/OrderSync.php:271
+msgid ""
+"A new delivery can only be created after the previous one is cancelled in "
+"Dalli."
+msgstr "Новую доставку можно оформить только после отмены предыдущей в Dalli."
+
+#. translators: %s: Dalli barcode of the cancelled delivery
+#: src/Orders/OrderSync.php:307
+#, php-format
+msgid ""
+"The cancelled Dalli delivery %s is closed. The order can be sent to Dalli "
+"again."
+msgstr "Отменённая доставка Dalli %s закрыта. Заказ можно отправить в Dalli заново."
+
 #. translators: %s: error message
-#: src/Orders/OrderSync.php:274
+#: src/Orders/OrderSync.php:333
 #, php-format
 msgid "Dalli: the order could not be sent. %s"
 msgstr "Dalli: не удалось отправить заказ. %s"
@@ -1438,12 +1462,12 @@ msgstr "Пункт выдачи %s"
 msgid "%s courier"
 msgstr "Курьер %s"
 
-#: src/Support/Format.php:73
+#: src/Support/Format.php:89
 msgid "same day"
 msgstr "в день заказа"
 
 #. translators: %d: number of days
-#: src/Support/Format.php:76
+#: src/Support/Format.php:92
 #, php-format
 msgid "%d day"
 msgid_plural "%d days"
@@ -1452,7 +1476,7 @@ msgstr[1] "%d дня"
 msgstr[2] "%d дней"
 
 #. translators: %s: delivery period such as "1-2"
-#: src/Support/Format.php:79
+#: src/Support/Format.php:95
 #, php-format
 msgid "%s days"
 msgstr "%s дн."

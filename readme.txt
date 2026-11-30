@@ -5,7 +5,7 @@ Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 8.1
 Requires Plugins: woocommerce
-Stable tag: 1.3.0
+Stable tag: 1.4.0
 WC requires at least: 8.5
 WC tested up to: 11.3
 License: GPLv2 or later
@@ -127,6 +127,9 @@ Copy `templates/order-delivery.php` (and `templates/emails/delivery.php`) to `yo
 9. Dalli tools page (transfer act, orders needing attention, diagnostics).
 
 == Changelog ==
+
+= 1.4.0 =
+* A cancelled delivery can be closed with "Create a new delivery": the date and interval become editable again and the order is sent under a new number.
 
 = 1.3.0 =
 * Order screen: change the courier delivery date and interval before the order is sent to Dalli; the change is recorded in the order notes.
