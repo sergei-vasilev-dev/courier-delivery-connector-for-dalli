@@ -2,14 +2,14 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Kurvio Courier Connector for Dalli 1.0.0\n"
+"Project-Id-Version: Kurvio Courier Connector for Dalli 1.3.0\n"
 "Report-Msgid-Bugs-To: https://github.com/sergei-vasilev-dev/courier-delivery-connector-for-dalli/issues\n"
 "Last-Translator: Sergey Vasilev\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-12T20:22:58+00:00\n"
+"POT-Creation-Date: 2026-11-30T12:01:03+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: kurvio-courier-connector-for-dalli\n"
@@ -42,7 +42,7 @@ msgstr ""
 
 #: src/Admin/OrderActions.php:163
 #: src/Admin/OrderActions.php:218
-#: src/Admin/SettingsPage.php:699
+#: src/Admin/SettingsPage.php:738
 #: src/Admin/ToolsPage.php:81
 msgid "You are not allowed to do this."
 msgstr ""
@@ -84,7 +84,7 @@ msgid "Could not get the stickers: %s Dalli only returns stickers for orders sen
 msgstr ""
 
 #: src/Admin/OrderActions.php:279
-#: src/Admin/OrderMetabox.php:126
+#: src/Admin/OrderMetabox.php:135
 msgid "Send to Dalli"
 msgstr ""
 
@@ -125,36 +125,84 @@ msgstr ""
 msgid "Status history"
 msgstr ""
 
-#: src/Admin/OrderMetabox.php:128
+#: src/Admin/OrderMetabox.php:137
 msgid "Refresh status"
 msgstr ""
 
-#: src/Admin/OrderMetabox.php:129
+#: src/Admin/OrderMetabox.php:138
 msgid "Download sticker"
 msgstr ""
 
-#: src/Admin/OrderMetabox.php:134
+#: src/Admin/OrderMetabox.php:143
 msgid "Cancel in Dalli"
 msgstr ""
 
-#: src/Admin/OrderMetabox.php:135
+#: src/Admin/OrderMetabox.php:144
 msgid "Cancel this delivery in Dalli?"
 msgstr ""
 
-#: src/Admin/OrderMetabox.php:141
+#: src/Admin/OrderMetabox.php:150
 msgid "Dalli only returns stickers for orders sent today."
 msgstr ""
 
-#: src/Admin/OrderMetabox.php:156
-#: src/Admin/OrderMetabox.php:160
+#: src/Admin/OrderMetabox.php:165
+#: src/Admin/OrderMetabox.php:169
 #: src/Admin/SettingsPage.php:74
 #: src/Admin/ToolsPage.php:67
 #: src/Domain/Catalog.php:48
 msgid "Dalli"
 msgstr ""
 
-#: src/Admin/OrderMetabox.php:209
+#: src/Admin/OrderMetabox.php:218
 msgid "Not sent"
+msgstr ""
+
+#: src/Admin/ScheduleEditor.php:98
+msgid "The order is already with Dalli: to change the delivery time, contact Dalli."
+msgstr ""
+
+#: src/Admin/ScheduleEditor.php:107
+msgid "Change delivery date and time"
+msgstr ""
+
+#: src/Admin/ScheduleEditor.php:112
+#: src/Admin/SettingsPage.php:548
+msgid "Do not change"
+msgstr ""
+
+#: src/Admin/ScheduleEditor.php:137
+msgid "Dalli did not offer intervals for this order; enter the date and time manually."
+msgstr ""
+
+#: src/Admin/ScheduleEditor.php:140
+#: src/Frontend/Checkout.php:106
+msgid "Delivery date"
+msgstr ""
+
+#: src/Admin/ScheduleEditor.php:146
+msgid "From"
+msgstr ""
+
+#: src/Admin/ScheduleEditor.php:148
+msgid "To"
+msgstr ""
+
+#: src/Admin/ScheduleEditor.php:153
+msgid "Save delivery time"
+msgstr ""
+
+#: src/Admin/ScheduleEditor.php:154
+msgid "Save before sending the order to Dalli."
+msgstr ""
+
+#: src/Admin/ScheduleEditor.php:196
+msgid "The delivery time was not saved: choose today or a later date and an end time after the start time."
+msgstr ""
+
+#. translators: 1: previous delivery date and interval, 2: new delivery date and interval
+#: src/Admin/ScheduleEditor.php:205
+#, php-format
+msgid "Delivery time changed: %1$s → %2$s"
 msgstr ""
 
 #: src/Admin/SettingsPage.php:141
@@ -220,7 +268,7 @@ msgid "Pickup address code from your Dalli manager. Required for rates from regi
 msgstr ""
 
 #: src/Admin/SettingsPage.php:200
-#: src/Admin/SettingsPage.php:626
+#: src/Admin/SettingsPage.php:665
 msgid "Connection test"
 msgstr ""
 
@@ -409,174 +457,214 @@ msgid "Default delivery time to"
 msgstr ""
 
 #: src/Admin/SettingsPage.php:413
-#: src/Orders/OrderData.php:194
-msgid "Delivery interval"
+msgid "Pickup point map"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:415
-msgid "Let customers choose the delivery date and time for Dalli courier delivery"
+#: src/Admin/SettingsPage.php:417
+msgid "OpenStreetMap (Leaflet, no key needed)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:418
+msgid "Yandex Maps (API key required)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:419
+msgid "No map, list only"
 msgstr ""
 
 #: src/Admin/SettingsPage.php:421
-msgid "Sticker (label) format"
-msgstr ""
-
-#: src/Admin/SettingsPage.php:425
-msgid "Zebra"
-msgstr ""
-
-#: src/Admin/SettingsPage.php:426
-msgid "A4 with frame"
+msgid "OpenStreetMap loads map tiles from tile.openstreetmap.org. Yandex Maps loads the script and tiles from api-maps.yandex.ru and requires a key and acceptance of the Yandex Maps terms. If the Yandex key is empty or the script cannot be loaded, OpenStreetMap is used instead."
 msgstr ""
 
 #: src/Admin/SettingsPage.php:427
-msgid "A4 without frame"
-msgstr ""
-
-#: src/Admin/SettingsPage.php:428
-msgid "A6"
+msgid "Yandex Maps API key"
 msgstr ""
 
 #: src/Admin/SettingsPage.php:429
+msgid "Key of the \"JavaScript API and HTTP Geocoder\" in the Yandex developer dashboard. In the key settings, restrict the allowed sites (HTTP Referer) to this store. The key is public: it is printed in the page source. You can also define DALLI_YANDEX_MAPS_KEY in wp-config.php."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:436
+msgid "Order cut-off time"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:438
+msgid "Orders placed before this time (site time zone, HH:MM) can be delivered the next day; later orders from the day after. Leave empty to use only the dates offered by Dalli."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:444
+msgid "Require date and time"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:446
+msgid "Customers must choose a delivery date and time (no \"as soon as possible\" option)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:452
+#: src/Orders/OrderData.php:195
+msgid "Delivery interval"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:454
+msgid "Let customers choose the delivery date and time for Dalli courier delivery"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:460
+msgid "Sticker (label) format"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:464
+msgid "Zebra"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:465
+msgid "A4 with frame"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:466
+msgid "A4 without frame"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:467
+msgid "A6"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:468
 msgid "100 x 50 mm"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:430
+#: src/Admin/SettingsPage.php:469
 msgid "105 x 148 mm"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:431
+#: src/Admin/SettingsPage.php:470
 msgid "75 x 120 mm"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:441
+#: src/Admin/SettingsPage.php:480
 #: templates/order-delivery.php:28
 msgid "Tracking"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:448
+#: src/Admin/SettingsPage.php:487
 msgid "Status synchronisation"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:450
+#: src/Admin/SettingsPage.php:489
 msgid "Refresh delivery statuses in the background"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:456
+#: src/Admin/SettingsPage.php:495
 msgid "Synchronisation interval"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:460
+#: src/Admin/SettingsPage.php:499
 msgid "Every 5 minutes"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:461
+#: src/Admin/SettingsPage.php:500
 msgid "Every 15 minutes"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:462
+#: src/Admin/SettingsPage.php:501
 msgid "Every 30 minutes"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:463
+#: src/Admin/SettingsPage.php:502
 msgid "Every hour"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:470
+#: src/Admin/SettingsPage.php:509
 msgid "Synchronisation method"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:474
+#: src/Admin/SettingsPage.php:513
 msgid "Query every open order (safe default)"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:475
+#: src/Admin/SettingsPage.php:514
 msgid "Account-wide \"changed statuses\" feed (fewer requests)"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:477
+#: src/Admin/SettingsPage.php:516
 msgid "The changes feed is shared by everything that uses your Dalli account: if another system reads it, each of you will miss updates. Use it only when this shop is the sole consumer."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:484
+#: src/Admin/SettingsPage.php:523
 msgid "Tracking link"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:487
+#: src/Admin/SettingsPage.php:526
 msgid "Optional public tracking page. Use {barcode} where the tracking number goes. Shown to customers when set."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:497
+#: src/Admin/SettingsPage.php:536
 msgid "Order status mapping"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:499
+#: src/Admin/SettingsPage.php:538
 msgid "Optionally change the WooCommerce order status when the delivery status changes. Leave \"Do not change\" to keep control of order statuses. Moving to \"Completed\" sends the customer e-mail."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:509
-msgid "Do not change"
-msgstr ""
-
-#: src/Admin/SettingsPage.php:518
+#: src/Admin/SettingsPage.php:557
 msgid "Logging"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:525
+#: src/Admin/SettingsPage.php:564
 #: src/Admin/ToolsPage.php:189
 msgid "Debug log"
 msgstr ""
 
 #. translators: %s: log source name
-#: src/Admin/SettingsPage.php:529
+#: src/Admin/SettingsPage.php:568
 #, php-format
 msgid "Log API requests and responses (source %s, see WooCommerce → Status → Logs). Logs contain customer data; the token is always redacted."
 msgstr ""
 
 #. translators: %s: PHP constant name
-#: src/Admin/SettingsPage.php:567
+#: src/Admin/SettingsPage.php:606
 #, php-format
 msgid "Defined by the %s constant in wp-config.php."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:579
+#: src/Admin/SettingsPage.php:618
 msgid "Not set"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:584
+#: src/Admin/SettingsPage.php:623
 msgid "Remove the saved token"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:590
+#: src/Admin/SettingsPage.php:629
 msgid "Leave empty to keep the saved token."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:628
+#: src/Admin/SettingsPage.php:667
 msgid "Test connection"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:630
+#: src/Admin/SettingsPage.php:669
 msgid "Calls the harmless \"services\" method with the saved settings. Save your changes first."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:654
+#: src/Admin/SettingsPage.php:693
 msgid "Checking…"
 msgstr ""
 
-#: src/Admin/SettingsPage.php:655
+#: src/Admin/SettingsPage.php:694
 msgid "The request failed."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:684
+#: src/Admin/SettingsPage.php:723
 msgid "Dalli test mode is on. The test platform is shared by all users: never send real customer data to it."
 msgstr ""
 
-#: src/Admin/SettingsPage.php:687
+#: src/Admin/SettingsPage.php:726
 msgid "Enter your Dalli API token to enable delivery rates."
 msgstr ""
 
 #. translators: %d: number of delivery types available in the contract
-#: src/Admin/SettingsPage.php:710
+#: src/Admin/SettingsPage.php:749
 #, php-format
 msgid "Connected. %d delivery type is available in your contract."
 msgid_plural "Connected. %d delivery types are available in your contract."
@@ -713,8 +801,8 @@ msgid "Magnit"
 msgstr ""
 
 #: src/Domain/Catalog.php:75
-#: src/Frontend/Checkout.php:86
-#: src/Orders/OrderData.php:186
+#: src/Frontend/Checkout.php:88
+#: src/Orders/OrderData.php:187
 msgid "Pickup point"
 msgstr ""
 
@@ -862,118 +950,138 @@ msgstr ""
 msgid "Dalli delivery is not selected."
 msgstr ""
 
-#: src/Frontend/AjaxController.php:166
-#: src/Frontend/AjaxController.php:210
+#: src/Frontend/AjaxController.php:167
+#: src/Frontend/AjaxController.php:211
 msgid "The selected delivery method does not use pickup points."
 msgstr ""
 
-#: src/Frontend/AjaxController.php:172
+#: src/Frontend/AjaxController.php:173
 msgid "Enter your city first."
 msgstr ""
 
-#: src/Frontend/AjaxController.php:177
+#: src/Frontend/AjaxController.php:178
 msgid "Pickup points are temporarily unavailable. Please try again later."
 msgstr ""
 
-#: src/Frontend/AjaxController.php:219
+#: src/Frontend/AjaxController.php:220
 msgid "This pickup point is not available. Please choose another one."
 msgstr ""
 
-#: src/Frontend/AjaxController.php:236
-#: src/Frontend/AjaxController.php:260
+#: src/Frontend/AjaxController.php:237
+#: src/Frontend/AjaxController.php:261
 msgid "Delivery intervals are not available for this method."
 msgstr ""
 
-#: src/Frontend/AjaxController.php:241
+#: src/Frontend/AjaxController.php:242
 msgid "Delivery intervals are temporarily unavailable."
 msgstr ""
 
-#: src/Frontend/AjaxController.php:287
+#: src/Frontend/AjaxController.php:288
 msgid "This delivery interval is not available. Please choose another one."
 msgstr ""
 
-#: src/Frontend/Checkout.php:84
+#: src/Frontend/Checkout.php:86
 msgid "Choose pickup point"
 msgstr ""
 
-#: src/Frontend/Checkout.php:85
+#: src/Frontend/Checkout.php:87
 msgid "Change pickup point"
 msgstr ""
 
-#: src/Frontend/Checkout.php:87
+#: src/Frontend/Checkout.php:89
+msgid "Enter your city to choose a pickup point."
+msgstr ""
+
+#: src/Frontend/Checkout.php:90
 msgid "No pickup point chosen yet."
 msgstr ""
 
-#: src/Frontend/Checkout.php:88
+#: src/Frontend/Checkout.php:91
 msgid "Choose a pickup point"
 msgstr ""
 
 #. translators: %s: town name
-#: src/Frontend/Checkout.php:90
+#: src/Frontend/Checkout.php:93
 #, php-format
 msgid "Pickup points in %s"
 msgstr ""
 
-#: src/Frontend/Checkout.php:91
+#: src/Frontend/Checkout.php:94
 msgid "Search by name or address"
 msgstr ""
 
-#: src/Frontend/Checkout.php:92
+#: src/Frontend/Checkout.php:95
 msgid "Close"
 msgstr ""
 
-#: src/Frontend/Checkout.php:93
+#: src/Frontend/Checkout.php:96
 msgid "Select"
 msgstr ""
 
-#: src/Frontend/Checkout.php:94
+#: src/Frontend/Checkout.php:97
 msgid "Selected"
 msgstr ""
 
-#: src/Frontend/Checkout.php:95
+#: src/Frontend/Checkout.php:98
 msgid "Loading…"
 msgstr ""
 
-#: src/Frontend/Checkout.php:96
+#: src/Frontend/Checkout.php:99
 msgid "No pickup points found."
 msgstr ""
 
 #. translators: %d: number of pickup points
-#: src/Frontend/Checkout.php:98
+#: src/Frontend/Checkout.php:101
 #, php-format
 msgid "%d pickup points"
 msgstr ""
 
-#: src/Frontend/Checkout.php:99
+#: src/Frontend/Checkout.php:102
 msgid "Showing the first results, refine your search to see more."
 msgstr ""
 
-#: src/Frontend/Checkout.php:100
+#: src/Frontend/Checkout.php:103
 msgid "Something went wrong. Please try again."
 msgstr ""
 
-#: src/Frontend/Checkout.php:101
+#: src/Frontend/Checkout.php:104
 msgid "Prepaid orders only"
 msgstr ""
 
-#: src/Frontend/Checkout.php:102
+#: src/Frontend/Checkout.php:105
 msgid "Parcel locker"
 msgstr ""
 
-#: src/Frontend/Checkout.php:103
-msgid "Delivery date"
-msgstr ""
-
-#: src/Frontend/Checkout.php:104
+#: src/Frontend/Checkout.php:107
 msgid "Delivery time"
 msgstr ""
 
-#: src/Frontend/Checkout.php:105
+#: src/Frontend/Checkout.php:108
 msgid "As soon as possible"
 msgstr ""
 
-#: src/Frontend/Checkout.php:106
+#: src/Frontend/Checkout.php:109
+msgid "Choose this pickup point"
+msgstr ""
+
+#: src/Frontend/Checkout.php:110
+msgid "Show on map"
+msgstr ""
+
+#: src/Frontend/Checkout.php:111
+msgid "Loading the map…"
+msgstr ""
+
+#: src/Frontend/Checkout.php:112
+msgid "The map is unavailable. You can choose a point from the list."
+msgstr ""
+
+#: src/Frontend/Checkout.php:113
 msgid "Please choose a pickup point."
+msgstr ""
+
+#: src/Frontend/Checkout.php:235
+msgid "Please choose a delivery date and time."
 msgstr ""
 
 #: src/Frontend/CheckoutValidator.php:32
@@ -994,25 +1102,25 @@ msgstr ""
 msgid "The chosen pickup point does not accept cash. Please choose another payment method or pickup point."
 msgstr ""
 
-#: src/Orders/OrderData.php:182
+#: src/Orders/OrderData.php:183
 msgid "Carrier"
 msgstr ""
 
-#: src/Orders/OrderData.php:188
+#: src/Orders/OrderData.php:189
 msgid "Opening hours"
 msgstr ""
 
 #. translators: 1: date, 2: start time, 3: end time
-#: src/Orders/OrderData.php:196
+#: src/Orders/OrderData.php:197
 #, php-format
 msgid "%1$s, %2$s–%3$s"
 msgstr ""
 
-#: src/Orders/OrderData.php:205
+#: src/Orders/OrderData.php:206
 msgid "Tracking number"
 msgstr ""
 
-#: src/Orders/OrderData.php:208
+#: src/Orders/OrderData.php:209
 msgid "Delivery status"
 msgstr ""
 
@@ -1139,29 +1247,45 @@ msgid "Delivery is free when the cart total reaches this amount. Leave empty to 
 msgstr ""
 
 #: src/Shipping/ShippingMethod.php:124
-msgid "Fixed price"
+msgid "Free shipping threshold counts"
 msgstr ""
 
-#: src/Shipping/ShippingMethod.php:127
-msgid "Charge this price for every rate instead of the carrier price. Leave empty to disable."
+#: src/Shipping/ShippingMethod.php:129
+msgid "Cart total after discounts and coupons"
+msgstr ""
+
+#: src/Shipping/ShippingMethod.php:130
+msgid "Cart total before discounts and coupons"
 msgstr ""
 
 #: src/Shipping/ShippingMethod.php:132
+msgid "Which amount is compared with \"Free shipping over\"."
+msgstr ""
+
+#: src/Shipping/ShippingMethod.php:136
+msgid "Fixed price"
+msgstr ""
+
+#: src/Shipping/ShippingMethod.php:139
+msgid "Charge this price for every rate instead of the carrier price. Leave empty to disable."
+msgstr ""
+
+#: src/Shipping/ShippingMethod.php:144
 msgid "Delivery period"
 msgstr ""
 
-#: src/Shipping/ShippingMethod.php:134
+#: src/Shipping/ShippingMethod.php:146
 msgid "Show the estimated delivery period next to the rate name"
 msgstr ""
 
 #. translators: %s: carrier name, e.g. CDEK
-#: src/Shipping/ShippingMethod.php:249
+#: src/Shipping/ShippingMethod.php:282
 #, php-format
 msgid "%s pickup point"
 msgstr ""
 
 #. translators: %s: carrier name, e.g. CDEK
-#: src/Shipping/ShippingMethod.php:252
+#: src/Shipping/ShippingMethod.php:285
 #, php-format
 msgid "%s courier"
 msgstr ""

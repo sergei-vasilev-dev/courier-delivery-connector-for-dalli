@@ -10,6 +10,7 @@ namespace DalliDelivery;
 use Automattic\WooCommerce\Utilities\FeaturesUtil;
 use DalliDelivery\Admin\OrderActions;
 use DalliDelivery\Admin\OrderMetabox;
+use DalliDelivery\Admin\ScheduleEditor;
 use DalliDelivery\Admin\SettingsPage;
 use DalliDelivery\Admin\SystemStatus;
 use DalliDelivery\Admin\ToolsPage;
@@ -139,6 +140,7 @@ final class Plugin {
 			( new ToolsPage( $this->settings() ) )->register();
 			( new SystemStatus( $this->settings() ) )->register();
 			( new OrderMetabox() )->register();
+			( new ScheduleEditor( $this->api(), $this->settings() ) )->register();
 			( new OrderActions( $this->order_sync(), $this->status_sync(), $this->api(), $this->settings() ) )->register();
 		}
 	}

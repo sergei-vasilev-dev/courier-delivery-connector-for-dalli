@@ -3,6 +3,12 @@
 All notable changes to this project are documented in this file. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project adheres to [Semantic Versioning](https://semver.org/).
 
+## [1.3.0] - 2026-11-30
+
+### Added
+- Order screen: the courier delivery date and interval can be changed before the order is sent to Dalli (intervals offered by Dalli, manual input when they are unavailable). The change is recorded in the order notes.
+- Action `dalli_delivery_order_metabox`.
+
 ## [1.2.1] - 2026-11-18
 
 ### Changed

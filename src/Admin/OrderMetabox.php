@@ -121,6 +121,15 @@ class OrderMetabox {
 			echo '</ol></details>';
 		}
 
+		/**
+		 * Fires inside the Dalli meta box, between the delivery summary and the action buttons.
+		 *
+		 * @since 1.3.0
+		 *
+		 * @param \WC_Order $order Order.
+		 */
+		do_action( 'dalli_delivery_order_metabox', $order );
+
 		echo '<p style="display:flex;flex-wrap:wrap;gap:6px;margin-top:1em;">';
 		if ( ! OrderData::is_sent( $order ) ) {
 			printf( '<a class="button button-primary" href="%1$s">%2$s</a>', esc_url( OrderActions::action_url( $order, 'send' ) ), esc_html__( 'Send to Dalli', 'kurvio-courier-connector-for-dalli' ) );

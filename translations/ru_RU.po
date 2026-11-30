@@ -3,34 +3,43 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Kurvio Courier Connector for Dalli 1.0.0\n"
-"Report-Msgid-Bugs-To: https://github.com/sergei-vasilev-dev/courier-delivery-connector-for-dalli/issues\n"
+"Report-Msgid-Bugs-To: https://github.com/sergei-vasilev-dev/courier-delivery-"
+"connector-for-dalli/issues\n"
+"POT-Creation-Date: 2026-11-30T12:01:03+00:00\n"
+"PO-Revision-Date: 2026-11-12 20:30+0000\n"
 "Last-Translator: Sergey Vasilev\n"
 "Language-Team: Russian\n"
 "Language: ru_RU\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-12T20:22:58+00:00\n"
-"PO-Revision-Date: 2026-11-12 20:30+0000\n"
 "X-Generator: WP-CLI 2.12.0\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "X-Domain: kurvio-courier-connector-for-dalli\n"
 
 #. Plugin Name of the plugin
-#: kurvio-courier-connector-for-dalli.php
-#: src/Admin/SystemStatus.php:54
+#: kurvio-courier-connector-for-dalli.php src/Admin/SystemStatus.php:54
 msgid "Kurvio Courier Connector for Dalli"
 msgstr "Интеграция доставки Dalli"
 
 #. Plugin URI of the plugin
 #: kurvio-courier-connector-for-dalli.php
-msgid "https://github.com/sergei-vasilev-dev/courier-delivery-connector-for-dalli"
-msgstr "https://github.com/sergei-vasilev-dev/courier-delivery-connector-for-dalli"
+msgid ""
+"https://github.com/sergei-vasilev-dev/courier-delivery-connector-for-dalli"
+msgstr ""
+"https://github.com/sergei-vasilev-dev/courier-delivery-connector-for-dalli"
 
 #. Description of the plugin
 #: kurvio-courier-connector-for-dalli.php
-msgid "Unofficial WooCommerce integration with the Dalli courier service: live shipping rates, pickup points, order creation, tracking and labels. Not affiliated with or endorsed by Dalli."
-msgstr "Неофициальная интеграция WooCommerce с курьерской службой Dalli: расчёт доставки в реальном времени, пункты выдачи, создание заказов, отслеживание и наклейки. Не связана с Dalli и не одобрена Dalli."
+msgid ""
+"Unofficial WooCommerce integration with the Dalli courier service: live "
+"shipping rates, pickup points, order creation, tracking and labels. Not "
+"affiliated with or endorsed by Dalli."
+msgstr ""
+"Неофициальная интеграция WooCommerce с курьерской службой Dalli: расчёт "
+"доставки в реальном времени, пункты выдачи, создание заказов, отслеживание и "
+"наклейки. Не связана с Dalli и не одобрена Dalli."
 
 #. Author of the plugin
 #: kurvio-courier-connector-for-dalli.php
@@ -42,10 +51,8 @@ msgstr "Sergey Vasilev"
 msgid "https://github.com/sergei-vasilev-dev"
 msgstr "https://github.com/sergei-vasilev-dev"
 
-#: src/Admin/OrderActions.php:163
-#: src/Admin/OrderActions.php:218
-#: src/Admin/SettingsPage.php:699
-#: src/Admin/ToolsPage.php:81
+#: src/Admin/OrderActions.php:163 src/Admin/OrderActions.php:218
+#: src/Admin/SettingsPage.php:738 src/Admin/ToolsPage.php:81
 msgid "You are not allowed to do this."
 msgstr "У вас нет прав на это действие."
 
@@ -54,8 +61,7 @@ msgid "Order not found."
 msgstr "Заказ не найден."
 
 #. translators: %s: Dalli barcode
-#: src/Admin/OrderActions.php:176
-#: src/Orders/OrderSync.php:196
+#: src/Admin/OrderActions.php:176 src/Orders/OrderSync.php:196
 #, php-format
 msgid "Order sent to Dalli. Tracking number: %s"
 msgstr "Заказ отправлен в Dalli. Номер для отслеживания: %s"
@@ -72,21 +78,24 @@ msgstr "Статус доставки обновлён."
 
 #: src/Admin/OrderActions.php:192
 msgid "Could not refresh the delivery status. See the Dalli log for details."
-msgstr "Не удалось обновить статус доставки. Подробности смотрите в журнале Dalli."
+msgstr ""
+"Не удалось обновить статус доставки. Подробности смотрите в журнале Dalli."
 
-#: src/Admin/OrderActions.php:199
-#: src/Orders/OrderSync.php:234
+#: src/Admin/OrderActions.php:199 src/Orders/OrderSync.php:234
 msgid "The order has not been sent to Dalli."
 msgstr "Заказ не был отправлен в Dalli."
 
 #. translators: %s: error message
 #: src/Admin/OrderActions.php:244
 #, php-format
-msgid "Could not get the stickers: %s Dalli only returns stickers for orders sent today."
-msgstr "Не удалось получить наклейки: %s Dalli выдаёт наклейки только для заказов, отправленных сегодня."
+msgid ""
+"Could not get the stickers: %s Dalli only returns stickers for orders sent "
+"today."
+msgstr ""
+"Не удалось получить наклейки: %s Dalli выдаёт наклейки только для заказов, "
+"отправленных сегодня."
 
-#: src/Admin/OrderActions.php:279
-#: src/Admin/OrderMetabox.php:126
+#: src/Admin/OrderActions.php:279 src/Admin/OrderMetabox.php:135
 msgid "Send to Dalli"
 msgstr "Отправить в Dalli"
 
@@ -97,15 +106,18 @@ msgstr "Печать наклеек Dalli"
 #. translators: 1: number of orders sent, 2: number of failures
 #: src/Admin/OrderActions.php:314
 #, php-format
-msgid "Dalli: %1$d order(s) sent, %2$d failed. Failures are listed in the order notes."
-msgstr "Dalli: отправлено заказов — %1$d, с ошибкой — %2$d. Ошибки указаны в примечаниях к заказам."
+msgid ""
+"Dalli: %1$d order(s) sent, %2$d failed. Failures are listed in the order "
+"notes."
+msgstr ""
+"Dalli: отправлено заказов — %1$d, с ошибкой — %2$d. Ошибки указаны в "
+"примечаниях к заказам."
 
 #: src/Admin/OrderActions.php:331
 msgid "None of the selected orders has been sent to Dalli."
 msgstr "Ни один из выбранных заказов не был отправлен в Dalli."
 
-#: src/Admin/OrderMetabox.php:55
-#: src/Shipping/ShippingMethod.php:34
+#: src/Admin/OrderMetabox.php:55 src/Shipping/ShippingMethod.php:34
 #: src/Shipping/ShippingMethod.php:71
 msgid "Dalli delivery"
 msgstr "Доставка Dalli"
@@ -114,8 +126,7 @@ msgstr "Доставка Dalli"
 msgid "Status updated"
 msgstr "Статус обновлён"
 
-#: src/Admin/OrderMetabox.php:100
-#: src/Domain/Catalog.php:74
+#: src/Admin/OrderMetabox.php:100 src/Domain/Catalog.php:74
 msgid "Courier"
 msgstr "Курьер"
 
@@ -127,48 +138,104 @@ msgstr "Последняя ошибка:"
 msgid "Status history"
 msgstr "История статусов"
 
-#: src/Admin/OrderMetabox.php:128
+#: src/Admin/OrderMetabox.php:137
 msgid "Refresh status"
 msgstr "Обновить статус"
 
-#: src/Admin/OrderMetabox.php:129
+#: src/Admin/OrderMetabox.php:138
 msgid "Download sticker"
 msgstr "Скачать наклейку"
 
-#: src/Admin/OrderMetabox.php:134
+#: src/Admin/OrderMetabox.php:143
 msgid "Cancel in Dalli"
 msgstr "Отменить в Dalli"
 
-#: src/Admin/OrderMetabox.php:135
+#: src/Admin/OrderMetabox.php:144
 msgid "Cancel this delivery in Dalli?"
 msgstr "Отменить эту доставку в Dalli?"
 
-#: src/Admin/OrderMetabox.php:141
+#: src/Admin/OrderMetabox.php:150
 msgid "Dalli only returns stickers for orders sent today."
 msgstr "Dalli выдаёт наклейки только для заказов, отправленных сегодня."
 
-#: src/Admin/OrderMetabox.php:156
-#: src/Admin/OrderMetabox.php:160
-#: src/Admin/SettingsPage.php:74
-#: src/Admin/ToolsPage.php:67
+#: src/Admin/OrderMetabox.php:165 src/Admin/OrderMetabox.php:169
+#: src/Admin/SettingsPage.php:74 src/Admin/ToolsPage.php:67
 #: src/Domain/Catalog.php:48
 msgid "Dalli"
 msgstr "Dalli"
 
-#: src/Admin/OrderMetabox.php:209
+#: src/Admin/OrderMetabox.php:218
 msgid "Not sent"
 msgstr "Не отправлен"
+
+#: src/Admin/ScheduleEditor.php:98
+msgid ""
+"The order is already with Dalli: to change the delivery time, contact Dalli."
+msgstr ""
+"Заказ уже передан в Dalli: чтобы перенести доставку, свяжитесь с Dalli."
+
+#: src/Admin/ScheduleEditor.php:107
+msgid "Change delivery date and time"
+msgstr "Изменить дату и время доставки"
+
+#: src/Admin/ScheduleEditor.php:112 src/Admin/SettingsPage.php:548
+msgid "Do not change"
+msgstr "Не менять"
+
+#: src/Admin/ScheduleEditor.php:137
+msgid ""
+"Dalli did not offer intervals for this order; enter the date and time "
+"manually."
+msgstr ""
+"Dalli не предложил интервалы для этого заказа: укажите дату и время вручную."
+
+#: src/Admin/ScheduleEditor.php:140 src/Frontend/Checkout.php:106
+msgid "Delivery date"
+msgstr "Дата доставки"
+
+#: src/Admin/ScheduleEditor.php:146
+msgid "From"
+msgstr "С"
+
+#: src/Admin/ScheduleEditor.php:148
+msgid "To"
+msgstr "До"
+
+#: src/Admin/ScheduleEditor.php:153
+msgid "Save delivery time"
+msgstr "Сохранить время доставки"
+
+#: src/Admin/ScheduleEditor.php:154
+msgid "Save before sending the order to Dalli."
+msgstr "Сохраните до отправки заказа в Dalli."
+
+#: src/Admin/ScheduleEditor.php:196
+msgid ""
+"The delivery time was not saved: choose today or a later date and an end "
+"time after the start time."
+msgstr ""
+"Время доставки не сохранено: выберите сегодняшнюю или более позднюю дату и "
+"время окончания позже времени начала."
+
+#. translators: 1: previous delivery date and interval, 2: new delivery date and interval
+#: src/Admin/ScheduleEditor.php:205
+#, php-format
+msgid "Delivery time changed: %1$s → %2$s"
+msgstr "Время доставки изменено: %1$s → %2$s"
 
 #: src/Admin/SettingsPage.php:141
 msgid "Dalli connection"
 msgstr "Подключение к Dalli"
 
 #: src/Admin/SettingsPage.php:143
-msgid "Unofficial integration. Not affiliated with or endorsed by Dalli. Get your token in the Dalli personal account (Account section)."
-msgstr "Неофициальная интеграция. Не связана с Dalli и не одобрена Dalli. Токен выдаётся в личном кабинете Dalli (раздел «Учётная запись»)."
+msgid ""
+"Unofficial integration. Not affiliated with or endorsed by Dalli. Get your "
+"token in the Dalli personal account (Account section)."
+msgstr ""
+"Неофициальная интеграция. Не связана с Dalli и не одобрена Dalli. Токен "
+"выдаётся в личном кабинете Dalli (раздел «Учётная запись»)."
 
-#: src/Admin/SettingsPage.php:149
-#: src/Admin/ToolsPage.php:182
+#: src/Admin/SettingsPage.php:149 src/Admin/ToolsPage.php:182
 msgid "Branch"
 msgstr "Филиал"
 
@@ -184,8 +251,7 @@ msgstr "Санкт-Петербург (spbapi.dalli-service.com)"
 msgid "The branch you have the contract with."
 msgstr "Филиал, с которым заключён договор."
 
-#: src/Admin/SettingsPage.php:163
-#: src/Admin/ToolsPage.php:183
+#: src/Admin/SettingsPage.php:163 src/Admin/ToolsPage.php:183
 msgid "Mode"
 msgstr "Режим"
 
@@ -210,19 +276,26 @@ msgid "Test API token"
 msgstr "Тестовый API-токен"
 
 #: src/Admin/SettingsPage.php:186
-msgid "Token of the shared Dalli test platform. You can also define DALLI_TEST_TOKEN in wp-config.php."
-msgstr "Токен общей тестовой платформы Dalli. Также можно задать константой DALLI_TEST_TOKEN в wp-config.php."
+msgid ""
+"Token of the shared Dalli test platform. You can also define "
+"DALLI_TEST_TOKEN in wp-config.php."
+msgstr ""
+"Токен общей тестовой платформы Dalli. Также можно задать константой "
+"DALLI_TEST_TOKEN в wp-config.php."
 
 #: src/Admin/SettingsPage.php:193
 msgid "Sender code"
 msgstr "Код отправителя"
 
 #: src/Admin/SettingsPage.php:195
-msgid "Pickup address code from your Dalli manager. Required for rates from regional branches; leave empty otherwise."
-msgstr "Код адреса забора, который выдаёт ваш менеджер Dalli. Нужен для расчёта из региональных филиалов, иначе оставьте пустым."
+msgid ""
+"Pickup address code from your Dalli manager. Required for rates from "
+"regional branches; leave empty otherwise."
+msgstr ""
+"Код адреса забора, который выдаёт ваш менеджер Dalli. Нужен для расчёта из "
+"региональных филиалов, иначе оставьте пустым."
 
-#: src/Admin/SettingsPage.php:200
-#: src/Admin/SettingsPage.php:626
+#: src/Admin/SettingsPage.php:200 src/Admin/SettingsPage.php:665
 msgid "Connection test"
 msgstr "Проверка соединения"
 
@@ -231,8 +304,12 @@ msgid "Parcel defaults"
 msgstr "Параметры посылки по умолчанию"
 
 #: src/Admin/SettingsPage.php:212
-msgid "Used when a product has no weight or dimensions. Product weight and dimensions use the native WooCommerce fields."
-msgstr "Используются, если у товара не указаны вес или габариты. Вес и габариты товара берутся из стандартных полей WooCommerce."
+msgid ""
+"Used when a product has no weight or dimensions. Product weight and "
+"dimensions use the native WooCommerce fields."
+msgstr ""
+"Используются, если у товара не указаны вес или габариты. Вес и габариты "
+"товара берутся из стандартных полей WooCommerce."
 
 #: src/Admin/SettingsPage.php:216
 msgid "Default product weight, kg"
@@ -271,8 +348,12 @@ msgid "Prices and declared value"
 msgstr "Цены и объявленная ценность"
 
 #: src/Admin/SettingsPage.php:246
-msgid "Markup, free shipping and fixed price are configured per shipping zone, in the \"Dalli delivery\" method settings."
-msgstr "Наценка, бесплатная доставка и фиксированная цена настраиваются для каждой зоны доставки в параметрах метода «Доставка Dalli»."
+msgid ""
+"Markup, free shipping and fixed price are configured per shipping zone, in "
+"the \"Dalli delivery\" method settings."
+msgstr ""
+"Наценка, бесплатная доставка и фиксированная цена настраиваются для каждой "
+"зоны доставки в параметрах метода «Доставка Dalli»."
 
 #: src/Admin/SettingsPage.php:252
 msgid "Declared value"
@@ -335,8 +416,12 @@ msgid "Payment methods"
 msgstr "Способы оплаты"
 
 #: src/Admin/SettingsPage.php:310
-msgid "Tell Dalli how the customer pays. Any gateway that is not listed below is treated as prepaid (the courier collects nothing)."
-msgstr "Укажите Dalli, как платит покупатель. Любой способ оплаты, не выбранный ниже, считается предоплатой (курьер ничего не берёт)."
+msgid ""
+"Tell Dalli how the customer pays. Any gateway that is not listed below is "
+"treated as prepaid (the courier collects nothing)."
+msgstr ""
+"Укажите Dalli, как платит покупатель. Любой способ оплаты, не выбранный "
+"ниже, считается предоплатой (курьер ничего не берёт)."
 
 #: src/Admin/SettingsPage.php:316
 msgid "Cash on receipt"
@@ -347,8 +432,12 @@ msgid "Card on receipt"
 msgstr "Картой при получении"
 
 #: src/Admin/SettingsPage.php:329
-msgid "Only Dalli couriers accept cards; for partners the order is sent as cash on receipt."
-msgstr "Карты принимают только курьеры Dalli; для партнёров заказ отправляется как оплата наличными при получении."
+msgid ""
+"Only Dalli couriers accept cards; for partners the order is sent as cash on "
+"receipt."
+msgstr ""
+"Карты принимают только курьеры Dalli; для партнёров заказ отправляется как "
+"оплата наличными при получении."
 
 #: src/Admin/SettingsPage.php:339
 msgid "Orders"
@@ -375,8 +464,13 @@ msgid "Order number prefix"
 msgstr "Префикс номера заказа"
 
 #: src/Admin/SettingsPage.php:361
-msgid "Added to the WooCommerce order number. Order numbers must be unique across your Dalli account; use a prefix when several shops share it."
-msgstr "Добавляется к номеру заказа WooCommerce. Номера заказов должны быть уникальными в рамках аккаунта Dalli; используйте префикс, если им пользуются несколько магазинов."
+msgid ""
+"Added to the WooCommerce order number. Order numbers must be unique across "
+"your Dalli account; use a prefix when several shops share it."
+msgstr ""
+"Добавляется к номеру заказа WooCommerce. Номера заказов должны быть "
+"уникальными в рамках аккаунта Dalli; используйте префикс, если им пользуются "
+"несколько магазинов."
 
 #: src/Admin/SettingsPage.php:368
 msgid "VAT rate of items"
@@ -411,180 +505,273 @@ msgid "Default delivery time to"
 msgstr "Время доставки по умолчанию, до"
 
 #: src/Admin/SettingsPage.php:413
-#: src/Orders/OrderData.php:194
+msgid "Pickup point map"
+msgstr "Карта пунктов выдачи"
+
+#: src/Admin/SettingsPage.php:417
+msgid "OpenStreetMap (Leaflet, no key needed)"
+msgstr "OpenStreetMap (Leaflet, ключ не нужен)"
+
+#: src/Admin/SettingsPage.php:418
+msgid "Yandex Maps (API key required)"
+msgstr "Яндекс Карты (нужен API-ключ)"
+
+#: src/Admin/SettingsPage.php:419
+msgid "No map, list only"
+msgstr "Без карты, только список"
+
+#: src/Admin/SettingsPage.php:421
+msgid ""
+"OpenStreetMap loads map tiles from tile.openstreetmap.org. Yandex Maps loads "
+"the script and tiles from api-maps.yandex.ru and requires a key and "
+"acceptance of the Yandex Maps terms. If the Yandex key is empty or the "
+"script cannot be loaded, OpenStreetMap is used instead."
+msgstr ""
+"OpenStreetMap загружает плитки карты с tile.openstreetmap.org. Яндекс Карты "
+"загружают скрипт и плитки с api-maps.yandex.ru, для них нужны ключ и "
+"согласие с условиями Яндекс Карт. Если ключ Яндекса пуст, используется "
+"OpenStreetMap."
+
+#: src/Admin/SettingsPage.php:427
+msgid "Yandex Maps API key"
+msgstr "API-ключ Яндекс Карт"
+
+#: src/Admin/SettingsPage.php:429
+msgid ""
+"Key of the \"JavaScript API and HTTP Geocoder\" in the Yandex developer "
+"dashboard. In the key settings, restrict the allowed sites (HTTP Referer) to "
+"this store. The key is public: it is printed in the page source. You can "
+"also define DALLI_YANDEX_MAPS_KEY in wp-config.php."
+msgstr ""
+"Ключ «JavaScript API и HTTP Геокодер» из кабинета разработчика Яндекса. В "
+"настройках ключа ограничьте разрешённые сайты (HTTP Referer) адресом этого "
+"магазина. Ключ публичный: он виден в коде страницы. Можно также задать "
+"константу DALLI_YANDEX_MAPS_KEY в wp-config.php."
+
+#: src/Admin/SettingsPage.php:436
+msgid "Order cut-off time"
+msgstr "Время отсечки заказов"
+
+#: src/Admin/SettingsPage.php:438
+msgid ""
+"Orders placed before this time (site time zone, HH:MM) can be delivered the "
+"next day; later orders from the day after. Leave empty to use only the dates "
+"offered by Dalli."
+msgstr ""
+"Заказы, оформленные до этого времени (часовой пояс сайта, ЧЧ:ММ), можно "
+"доставить на следующий день, более поздние — со дня после. Пусто — только "
+"даты, которые предлагает Dalli."
+
+#: src/Admin/SettingsPage.php:444
+msgid "Require date and time"
+msgstr "Обязательные дата и время"
+
+#: src/Admin/SettingsPage.php:446
+msgid ""
+"Customers must choose a delivery date and time (no \"as soon as possible\" "
+"option)"
+msgstr ""
+"Покупатель обязан выбрать дату и время доставки (без варианта «как можно "
+"скорее»)"
+
+#: src/Admin/SettingsPage.php:452 src/Orders/OrderData.php:195
 msgid "Delivery interval"
 msgstr "Интервал доставки"
 
-#: src/Admin/SettingsPage.php:415
-msgid "Let customers choose the delivery date and time for Dalli courier delivery"
+#: src/Admin/SettingsPage.php:454
+msgid ""
+"Let customers choose the delivery date and time for Dalli courier delivery"
 msgstr "Позволить покупателям выбирать дату и время доставки курьером Dalli"
 
-#: src/Admin/SettingsPage.php:421
+#: src/Admin/SettingsPage.php:460
 msgid "Sticker (label) format"
 msgstr "Формат наклейки (ярлыка)"
 
-#: src/Admin/SettingsPage.php:425
+#: src/Admin/SettingsPage.php:464
 msgid "Zebra"
 msgstr "Zebra"
 
-#: src/Admin/SettingsPage.php:426
+#: src/Admin/SettingsPage.php:465
 msgid "A4 with frame"
 msgstr "A4 с рамкой"
 
-#: src/Admin/SettingsPage.php:427
+#: src/Admin/SettingsPage.php:466
 msgid "A4 without frame"
 msgstr "A4 без рамки"
 
-#: src/Admin/SettingsPage.php:428
+#: src/Admin/SettingsPage.php:467
 msgid "A6"
 msgstr "A6"
 
-#: src/Admin/SettingsPage.php:429
+#: src/Admin/SettingsPage.php:468
 msgid "100 x 50 mm"
 msgstr "100 × 50 мм"
 
-#: src/Admin/SettingsPage.php:430
+#: src/Admin/SettingsPage.php:469
 msgid "105 x 148 mm"
 msgstr "105 × 148 мм"
 
-#: src/Admin/SettingsPage.php:431
+#: src/Admin/SettingsPage.php:470
 msgid "75 x 120 mm"
 msgstr "75 × 120 мм"
 
-#: src/Admin/SettingsPage.php:441
-#: templates/order-delivery.php:28
+#: src/Admin/SettingsPage.php:480 templates/order-delivery.php:28
 msgid "Tracking"
 msgstr "Отслеживание"
 
-#: src/Admin/SettingsPage.php:448
+#: src/Admin/SettingsPage.php:487
 msgid "Status synchronisation"
 msgstr "Синхронизация статусов"
 
-#: src/Admin/SettingsPage.php:450
+#: src/Admin/SettingsPage.php:489
 msgid "Refresh delivery statuses in the background"
 msgstr "Обновлять статусы доставки в фоновом режиме"
 
-#: src/Admin/SettingsPage.php:456
+#: src/Admin/SettingsPage.php:495
 msgid "Synchronisation interval"
 msgstr "Интервал синхронизации"
 
-#: src/Admin/SettingsPage.php:460
+#: src/Admin/SettingsPage.php:499
 msgid "Every 5 minutes"
 msgstr "Каждые 5 минут"
 
-#: src/Admin/SettingsPage.php:461
+#: src/Admin/SettingsPage.php:500
 msgid "Every 15 minutes"
 msgstr "Каждые 15 минут"
 
-#: src/Admin/SettingsPage.php:462
+#: src/Admin/SettingsPage.php:501
 msgid "Every 30 minutes"
 msgstr "Каждые 30 минут"
 
-#: src/Admin/SettingsPage.php:463
+#: src/Admin/SettingsPage.php:502
 msgid "Every hour"
 msgstr "Каждый час"
 
-#: src/Admin/SettingsPage.php:470
+#: src/Admin/SettingsPage.php:509
 msgid "Synchronisation method"
 msgstr "Способ синхронизации"
 
-#: src/Admin/SettingsPage.php:474
+#: src/Admin/SettingsPage.php:513
 msgid "Query every open order (safe default)"
 msgstr "Запрашивать каждый незавершённый заказ (безопасный вариант)"
 
-#: src/Admin/SettingsPage.php:475
+#: src/Admin/SettingsPage.php:514
 msgid "Account-wide \"changed statuses\" feed (fewer requests)"
 msgstr "Общая лента «изменённых статусов» аккаунта (меньше запросов)"
 
-#: src/Admin/SettingsPage.php:477
-msgid "The changes feed is shared by everything that uses your Dalli account: if another system reads it, each of you will miss updates. Use it only when this shop is the sole consumer."
-msgstr "Лента изменений общая для всего, что использует ваш аккаунт Dalli: если её читает другая система, обе будут пропускать обновления. Включайте, только если этот магазин — единственный потребитель."
+#: src/Admin/SettingsPage.php:516
+msgid ""
+"The changes feed is shared by everything that uses your Dalli account: if "
+"another system reads it, each of you will miss updates. Use it only when "
+"this shop is the sole consumer."
+msgstr ""
+"Лента изменений общая для всего, что использует ваш аккаунт Dalli: если её "
+"читает другая система, обе будут пропускать обновления. Включайте, только "
+"если этот магазин — единственный потребитель."
 
-#: src/Admin/SettingsPage.php:484
+#: src/Admin/SettingsPage.php:523
 msgid "Tracking link"
 msgstr "Ссылка для отслеживания"
 
-#: src/Admin/SettingsPage.php:487
-msgid "Optional public tracking page. Use {barcode} where the tracking number goes. Shown to customers when set."
-msgstr "Необязательная публичная страница отслеживания. Вместо номера отслеживания подставьте {barcode}. Если задана, показывается покупателям."
+#: src/Admin/SettingsPage.php:526
+msgid ""
+"Optional public tracking page. Use {barcode} where the tracking number goes. "
+"Shown to customers when set."
+msgstr ""
+"Необязательная публичная страница отслеживания. Вместо номера отслеживания "
+"подставьте {barcode}. Если задана, показывается покупателям."
 
-#: src/Admin/SettingsPage.php:497
+#: src/Admin/SettingsPage.php:536
 msgid "Order status mapping"
 msgstr "Соответствие статусов заказа"
 
-#: src/Admin/SettingsPage.php:499
-msgid "Optionally change the WooCommerce order status when the delivery status changes. Leave \"Do not change\" to keep control of order statuses. Moving to \"Completed\" sends the customer e-mail."
-msgstr "При необходимости меняйте статус заказа WooCommerce при изменении статуса доставки. Оставьте «Не менять», чтобы управлять статусами самостоятельно. Переход в «Выполнен» отправляет письмо покупателю."
+#: src/Admin/SettingsPage.php:538
+msgid ""
+"Optionally change the WooCommerce order status when the delivery status "
+"changes. Leave \"Do not change\" to keep control of order statuses. Moving "
+"to \"Completed\" sends the customer e-mail."
+msgstr ""
+"При необходимости меняйте статус заказа WooCommerce при изменении статуса "
+"доставки. Оставьте «Не менять», чтобы управлять статусами самостоятельно. "
+"Переход в «Выполнен» отправляет письмо покупателю."
 
-#: src/Admin/SettingsPage.php:509
-msgid "Do not change"
-msgstr "Не менять"
-
-#: src/Admin/SettingsPage.php:518
+#: src/Admin/SettingsPage.php:557
 msgid "Logging"
 msgstr "Журналирование"
 
-#: src/Admin/SettingsPage.php:525
-#: src/Admin/ToolsPage.php:189
+#: src/Admin/SettingsPage.php:564 src/Admin/ToolsPage.php:189
 msgid "Debug log"
 msgstr "Журнал отладки"
 
 #. translators: %s: log source name
-#: src/Admin/SettingsPage.php:529
+#: src/Admin/SettingsPage.php:568
 #, php-format
-msgid "Log API requests and responses (source %s, see WooCommerce → Status → Logs). Logs contain customer data; the token is always redacted."
-msgstr "Записывать запросы и ответы API (источник %s, см. WooCommerce → Состояние → Журналы). Журналы содержат данные покупателей; токен всегда скрывается."
+msgid ""
+"Log API requests and responses (source %s, see WooCommerce → Status → Logs). "
+"Logs contain customer data; the token is always redacted."
+msgstr ""
+"Записывать запросы и ответы API (источник %s, см. WooCommerce → Состояние → "
+"Журналы). Журналы содержат данные покупателей; токен всегда скрывается."
 
 #. translators: %s: PHP constant name
-#: src/Admin/SettingsPage.php:567
+#: src/Admin/SettingsPage.php:606
 #, php-format
 msgid "Defined by the %s constant in wp-config.php."
 msgstr "Задан константой %s в wp-config.php."
 
-#: src/Admin/SettingsPage.php:579
+#: src/Admin/SettingsPage.php:618
 msgid "Not set"
 msgstr "Не задан"
 
-#: src/Admin/SettingsPage.php:584
+#: src/Admin/SettingsPage.php:623
 msgid "Remove the saved token"
 msgstr "Удалить сохранённый токен"
 
-#: src/Admin/SettingsPage.php:590
+#: src/Admin/SettingsPage.php:629
 msgid "Leave empty to keep the saved token."
 msgstr "Оставьте пустым, чтобы сохранить текущий токен."
 
-#: src/Admin/SettingsPage.php:628
+#: src/Admin/SettingsPage.php:667
 msgid "Test connection"
 msgstr "Проверить соединение"
 
-#: src/Admin/SettingsPage.php:630
-msgid "Calls the harmless \"services\" method with the saved settings. Save your changes first."
-msgstr "Вызывает безопасный метод «services» с сохранёнными настройками. Сначала сохраните изменения."
+#: src/Admin/SettingsPage.php:669
+msgid ""
+"Calls the harmless \"services\" method with the saved settings. Save your "
+"changes first."
+msgstr ""
+"Вызывает безопасный метод «services» с сохранёнными настройками. Сначала "
+"сохраните изменения."
 
-#: src/Admin/SettingsPage.php:654
+#: src/Admin/SettingsPage.php:693
 msgid "Checking…"
 msgstr "Проверка…"
 
-#: src/Admin/SettingsPage.php:655
+#: src/Admin/SettingsPage.php:694
 msgid "The request failed."
 msgstr "Запрос не удался."
 
-#: src/Admin/SettingsPage.php:684
-msgid "Dalli test mode is on. The test platform is shared by all users: never send real customer data to it."
-msgstr "Включён тестовый режим Dalli. Тестовая платформа общая для всех пользователей: не отправляйте на неё реальные данные покупателей."
+#: src/Admin/SettingsPage.php:723
+msgid ""
+"Dalli test mode is on. The test platform is shared by all users: never send "
+"real customer data to it."
+msgstr ""
+"Включён тестовый режим Dalli. Тестовая платформа общая для всех "
+"пользователей: не отправляйте на неё реальные данные покупателей."
 
-#: src/Admin/SettingsPage.php:687
+#: src/Admin/SettingsPage.php:726
 msgid "Enter your Dalli API token to enable delivery rates."
 msgstr "Введите API-токен Dalli, чтобы включить расчёт доставки."
 
 #. translators: %d: number of delivery types available in the contract
-#: src/Admin/SettingsPage.php:710
+#: src/Admin/SettingsPage.php:749
 #, php-format
 msgid "Connected. %d delivery type is available in your contract."
 msgid_plural "Connected. %d delivery types are available in your contract."
 msgstr[0] "Соединение установлено. В вашем договоре доступен %d тип доставки."
 msgstr[1] "Соединение установлено. В вашем договоре доступно %d типа доставки."
-msgstr[2] "Соединение установлено. В вашем договоре доступно %d типов доставки."
+msgstr[2] ""
+"Соединение установлено. В вашем договоре доступно %d типов доставки."
 
 #: src/Admin/ToolsPage.php:66
 msgid "Dalli tools"
@@ -603,8 +790,12 @@ msgid "Transfer act"
 msgstr "Акт приёма-передачи"
 
 #: src/Admin/ToolsPage.php:91
-msgid "Download the acceptance and transfer act (PDF) for all orders sent to Dalli today. Orders sent on other days are ignored by Dalli."
-msgstr "Скачайте акт приёма-передачи (PDF) по всем заказам, отправленным в Dalli сегодня. Заказы, отправленные в другие дни, Dalli игнорирует."
+msgid ""
+"Download the acceptance and transfer act (PDF) for all orders sent to Dalli "
+"today. Orders sent on other days are ignored by Dalli."
+msgstr ""
+"Скачайте акт приёма-передачи (PDF) по всем заказам, отправленным в Dalli "
+"сегодня. Заказы, отправленные в другие дни, Dalli игнорирует."
 
 #: src/Admin/ToolsPage.php:94
 msgid "Download today's act"
@@ -682,8 +873,7 @@ msgstr "Пустой ответ от API Dalli."
 msgid "Unexpected DOCTYPE in the Dalli API response."
 msgstr "Неожиданный DOCTYPE в ответе API Dalli."
 
-#: src/Api/XmlParser.php:50
-#: src/Api/XmlParser.php:55
+#: src/Api/XmlParser.php:50 src/Api/XmlParser.php:55
 msgid "Malformed XML in the Dalli API response."
 msgstr "Некорректный XML в ответе API Dalli."
 
@@ -715,9 +905,8 @@ msgstr "5Post"
 msgid "Magnit"
 msgstr "Магнит"
 
-#: src/Domain/Catalog.php:75
-#: src/Frontend/Checkout.php:86
-#: src/Orders/OrderData.php:186
+#: src/Domain/Catalog.php:75 src/Frontend/Checkout.php:88
+#: src/Orders/OrderData.php:187
 msgid "Pickup point"
 msgstr "Пункт выдачи"
 
@@ -865,123 +1054,145 @@ msgstr "Ваша корзина пуста."
 msgid "Dalli delivery is not selected."
 msgstr "Доставка Dalli не выбрана."
 
-#: src/Frontend/AjaxController.php:166
-#: src/Frontend/AjaxController.php:210
+#: src/Frontend/AjaxController.php:167 src/Frontend/AjaxController.php:211
 msgid "The selected delivery method does not use pickup points."
 msgstr "Выбранный способ доставки не использует пункты выдачи."
 
-#: src/Frontend/AjaxController.php:172
+#: src/Frontend/AjaxController.php:173
 msgid "Enter your city first."
 msgstr "Сначала укажите город."
 
-#: src/Frontend/AjaxController.php:177
+#: src/Frontend/AjaxController.php:178
 msgid "Pickup points are temporarily unavailable. Please try again later."
 msgstr "Пункты выдачи временно недоступны. Пожалуйста, попробуйте позже."
 
-#: src/Frontend/AjaxController.php:219
+#: src/Frontend/AjaxController.php:220
 msgid "This pickup point is not available. Please choose another one."
 msgstr "Этот пункт выдачи недоступен. Пожалуйста, выберите другой."
 
-#: src/Frontend/AjaxController.php:236
-#: src/Frontend/AjaxController.php:260
+#: src/Frontend/AjaxController.php:237 src/Frontend/AjaxController.php:261
 msgid "Delivery intervals are not available for this method."
 msgstr "Для этого способа доставки интервалы недоступны."
 
-#: src/Frontend/AjaxController.php:241
+#: src/Frontend/AjaxController.php:242
 msgid "Delivery intervals are temporarily unavailable."
 msgstr "Интервалы доставки временно недоступны."
 
-#: src/Frontend/AjaxController.php:287
+#: src/Frontend/AjaxController.php:288
 msgid "This delivery interval is not available. Please choose another one."
 msgstr "Этот интервал доставки недоступен. Пожалуйста, выберите другой."
 
-#: src/Frontend/Checkout.php:84
+#: src/Frontend/Checkout.php:86
 msgid "Choose pickup point"
 msgstr "Выбрать пункт выдачи"
 
-#: src/Frontend/Checkout.php:85
+#: src/Frontend/Checkout.php:87
 msgid "Change pickup point"
 msgstr "Изменить пункт выдачи"
 
-#: src/Frontend/Checkout.php:87
+#: src/Frontend/Checkout.php:89
+msgid "Enter your city to choose a pickup point."
+msgstr "Укажите город, чтобы выбрать пункт выдачи."
+
+#: src/Frontend/Checkout.php:90
 msgid "No pickup point chosen yet."
 msgstr "Пункт выдачи ещё не выбран."
 
-#: src/Frontend/Checkout.php:88
+#: src/Frontend/Checkout.php:91
 msgid "Choose a pickup point"
 msgstr "Выберите пункт выдачи"
 
 #. translators: %s: town name
-#: src/Frontend/Checkout.php:90
+#: src/Frontend/Checkout.php:93
 #, php-format
 msgid "Pickup points in %s"
 msgstr "Пункты выдачи: %s"
 
-#: src/Frontend/Checkout.php:91
+#: src/Frontend/Checkout.php:94
 msgid "Search by name or address"
 msgstr "Поиск по названию или адресу"
 
-#: src/Frontend/Checkout.php:92
+#: src/Frontend/Checkout.php:95
 msgid "Close"
 msgstr "Закрыть"
 
-#: src/Frontend/Checkout.php:93
+#: src/Frontend/Checkout.php:96
 msgid "Select"
 msgstr "Выбрать"
 
-#: src/Frontend/Checkout.php:94
+#: src/Frontend/Checkout.php:97
 msgid "Selected"
 msgstr "Выбран"
 
-#: src/Frontend/Checkout.php:95
+#: src/Frontend/Checkout.php:98
 msgid "Loading…"
 msgstr "Загрузка…"
 
-#: src/Frontend/Checkout.php:96
+#: src/Frontend/Checkout.php:99
 msgid "No pickup points found."
 msgstr "Пункты выдачи не найдены."
 
 #. translators: %d: number of pickup points
-#: src/Frontend/Checkout.php:98
+#: src/Frontend/Checkout.php:101
 #, php-format
 msgid "%d pickup points"
 msgstr "Пунктов выдачи: %d"
 
-#: src/Frontend/Checkout.php:99
+#: src/Frontend/Checkout.php:102
 msgid "Showing the first results, refine your search to see more."
 msgstr "Показаны первые результаты, уточните поиск, чтобы увидеть больше."
 
-#: src/Frontend/Checkout.php:100
+#: src/Frontend/Checkout.php:103
 msgid "Something went wrong. Please try again."
 msgstr "Что-то пошло не так. Пожалуйста, попробуйте ещё раз."
 
-#: src/Frontend/Checkout.php:101
+#: src/Frontend/Checkout.php:104
 msgid "Prepaid orders only"
 msgstr "Только предоплаченные заказы"
 
-#: src/Frontend/Checkout.php:102
+#: src/Frontend/Checkout.php:105
 msgid "Parcel locker"
 msgstr "Постамат"
 
-#: src/Frontend/Checkout.php:103
-msgid "Delivery date"
-msgstr "Дата доставки"
-
-#: src/Frontend/Checkout.php:104
+#: src/Frontend/Checkout.php:107
 msgid "Delivery time"
 msgstr "Время доставки"
 
-#: src/Frontend/Checkout.php:105
+#: src/Frontend/Checkout.php:108
 msgid "As soon as possible"
 msgstr "Как можно скорее"
 
-#: src/Frontend/Checkout.php:106
+#: src/Frontend/Checkout.php:109
+msgid "Choose this pickup point"
+msgstr "Выбрать этот пункт выдачи"
+
+#: src/Frontend/Checkout.php:110
+msgid "Show on map"
+msgstr "Показать на карте"
+
+#: src/Frontend/Checkout.php:111
+msgid "Loading the map…"
+msgstr "Загружаем карту…"
+
+#: src/Frontend/Checkout.php:112
+msgid "The map is unavailable. You can choose a point from the list."
+msgstr "Карта недоступна. Выберите пункт из списка."
+
+#: src/Frontend/Checkout.php:113
 msgid "Please choose a pickup point."
 msgstr "Пожалуйста, выберите пункт выдачи."
 
+#: src/Frontend/Checkout.php:235
+msgid "Please choose a delivery date and time."
+msgstr "Выберите дату и время доставки."
+
 #: src/Frontend/CheckoutValidator.php:32
-msgid "This delivery option is available for prepaid orders only. Please choose online payment or another delivery option."
-msgstr "Этот способ доставки доступен только для предоплаченных заказов. Выберите онлайн-оплату или другой способ доставки."
+msgid ""
+"This delivery option is available for prepaid orders only. Please choose "
+"online payment or another delivery option."
+msgstr ""
+"Этот способ доставки доступен только для предоплаченных заказов. Выберите "
+"онлайн-оплату или другой способ доставки."
 
 #. translators: %s: carrier name
 #: src/Frontend/CheckoutValidator.php:42
@@ -990,37 +1201,44 @@ msgid "Please choose a %s pickup point."
 msgstr "Пожалуйста, выберите пункт выдачи %s."
 
 #: src/Frontend/CheckoutValidator.php:49
-msgid "The chosen pickup point accepts prepaid orders only. Please choose online payment or another pickup point."
-msgstr "Выбранный пункт выдачи принимает только предоплаченные заказы. Выберите онлайн-оплату или другой пункт выдачи."
+msgid ""
+"The chosen pickup point accepts prepaid orders only. Please choose online "
+"payment or another pickup point."
+msgstr ""
+"Выбранный пункт выдачи принимает только предоплаченные заказы. Выберите "
+"онлайн-оплату или другой пункт выдачи."
 
 #: src/Frontend/CheckoutValidator.php:52
-msgid "The chosen pickup point does not accept cash. Please choose another payment method or pickup point."
-msgstr "Выбранный пункт выдачи не принимает наличные. Выберите другой способ оплаты или другой пункт выдачи."
+msgid ""
+"The chosen pickup point does not accept cash. Please choose another payment "
+"method or pickup point."
+msgstr ""
+"Выбранный пункт выдачи не принимает наличные. Выберите другой способ оплаты "
+"или другой пункт выдачи."
 
-#: src/Orders/OrderData.php:182
+#: src/Orders/OrderData.php:183
 msgid "Carrier"
 msgstr "Перевозчик"
 
-#: src/Orders/OrderData.php:188
+#: src/Orders/OrderData.php:189
 msgid "Opening hours"
 msgstr "Режим работы"
 
 #. translators: 1: date, 2: start time, 3: end time
-#: src/Orders/OrderData.php:196
+#: src/Orders/OrderData.php:197
 #, php-format
 msgid "%1$s, %2$s–%3$s"
 msgstr "%1$s, %2$s–%3$s"
 
-#: src/Orders/OrderData.php:205
+#: src/Orders/OrderData.php:206
 msgid "Tracking number"
 msgstr "Номер для отслеживания"
 
-#: src/Orders/OrderData.php:208
+#: src/Orders/OrderData.php:209
 msgid "Delivery status"
 msgstr "Статус доставки"
 
-#: src/Orders/OrderSync.php:155
-#: src/Orders/PayloadFactory.php:50
+#: src/Orders/OrderSync.php:155 src/Orders/PayloadFactory.php:50
 msgid "The order does not use the Dalli shipping method."
 msgstr "Заказ не использует способ доставки Dalli."
 
@@ -1033,8 +1251,11 @@ msgid "Dalli did not return a barcode."
 msgstr "Dalli не вернула штрихкод."
 
 #: src/Orders/OrderSync.php:248
-msgid "Delivery cancelled in Dalli. The status will change after Dalli processes the request."
-msgstr "Доставка отменена в Dalli. Статус изменится после обработки запроса в Dalli."
+msgid ""
+"Delivery cancelled in Dalli. The status will change after Dalli processes "
+"the request."
+msgstr ""
+"Доставка отменена в Dalli. Статус изменится после обработки запроса в Dalli."
 
 #. translators: %s: error message
 #: src/Orders/OrderSync.php:274
@@ -1051,8 +1272,12 @@ msgid "No pickup point was chosen for this order."
 msgstr "Для этого заказа не выбран пункт выдачи."
 
 #: src/Orders/PayloadFactory.php:94
-msgid "This delivery option accepts prepaid orders only, but the order is paid on receipt."
-msgstr "Этот способ доставки принимает только предоплаченные заказы, но заказ оплачивается при получении."
+msgid ""
+"This delivery option accepts prepaid orders only, but the order is paid on "
+"receipt."
+msgstr ""
+"Этот способ доставки принимает только предоплаченные заказы, но заказ "
+"оплачивается при получении."
 
 #. translators: %s: order number
 #: src/Orders/PayloadFactory.php:103
@@ -1073,24 +1298,38 @@ msgid "Status changed by the Dalli delivery status %s."
 msgstr "Статус изменён по статусу доставки Dalli %s."
 
 #: src/Plugin.php:157
-msgid "Kurvio Courier Connector for Dalli requires WooCommerce to be installed and active."
-msgstr "Плагин «Интеграция доставки Dalli» требует установленного и активного WooCommerce."
+msgid ""
+"Kurvio Courier Connector for Dalli requires WooCommerce to be installed and "
+"active."
+msgstr ""
+"Плагин «Интеграция доставки Dalli» требует установленного и активного "
+"WooCommerce."
 
 #: src/Plugin.php:178
 msgid "Settings"
 msgstr "Настройки"
 
 #: src/Shipping/ShippingMethod.php:35
-msgid "Live delivery rates and pickup points from the Dalli courier service and its partners. Connection settings are under WooCommerce → Settings → Shipping → Dalli."
-msgstr "Расчёт доставки в реальном времени и пункты выдачи курьерской службы Dalli и её партнёров. Параметры подключения находятся в разделе WooCommerce → Настройки → Доставка → Dalli."
+msgid ""
+"Live delivery rates and pickup points from the Dalli courier service and its "
+"partners. Connection settings are under WooCommerce → Settings → Shipping → "
+"Dalli."
+msgstr ""
+"Расчёт доставки в реальном времени и пункты выдачи курьерской службы Dalli и "
+"её партнёров. Параметры подключения находятся в разделе WooCommerce → "
+"Настройки → Доставка → Dalli."
 
 #: src/Shipping/ShippingMethod.php:68
 msgid "Method title"
 msgstr "Название метода"
 
 #: src/Shipping/ShippingMethod.php:70
-msgid "Shown in the admin only; customers see the carrier and delivery type of each rate."
-msgstr "Показывается только в админке; покупатели видят перевозчика и тип доставки каждого тарифа."
+msgid ""
+"Shown in the admin only; customers see the carrier and delivery type of each "
+"rate."
+msgstr ""
+"Показывается только в админке; покупатели видят перевозчика и тип доставки "
+"каждого тарифа."
 
 #: src/Shipping/ShippingMethod.php:75
 msgid "Tax status"
@@ -1110,8 +1349,12 @@ msgid "Carriers"
 msgstr "Перевозчики"
 
 #: src/Shipping/ShippingMethod.php:90
-msgid "Only the selected carriers are priced. Each one adds a request to the Dalli API (cached)."
-msgstr "Рассчитывается только стоимость выбранных перевозчиков. Каждый добавляет запрос к API Dalli (с кэшированием)."
+msgid ""
+"Only the selected carriers are priced. Each one adds a request to the Dalli "
+"API (cached)."
+msgstr ""
+"Рассчитывается только стоимость выбранных перевозчиков. Каждый добавляет "
+"запрос к API Dalli (с кэшированием)."
 
 #: src/Shipping/ShippingMethod.php:93
 msgid "Delivery types"
@@ -1131,40 +1374,66 @@ msgstr "Фиксированная наценка"
 
 #: src/Shipping/ShippingMethod.php:111
 msgid "Amount added to the carrier price (may be negative to give a discount)."
-msgstr "Сумма, добавляемая к цене перевозчика (может быть отрицательной — это скидка)."
+msgstr ""
+"Сумма, добавляемая к цене перевозчика (может быть отрицательной — это "
+"скидка)."
 
 #: src/Shipping/ShippingMethod.php:116
 msgid "Free shipping over"
 msgstr "Бесплатная доставка от"
 
 #: src/Shipping/ShippingMethod.php:119
-msgid "Delivery is free when the cart total reaches this amount. Leave empty to disable."
-msgstr "Доставка бесплатна, когда сумма корзины достигает этого значения. Оставьте пустым, чтобы отключить."
+msgid ""
+"Delivery is free when the cart total reaches this amount. Leave empty to "
+"disable."
+msgstr ""
+"Доставка бесплатна, когда сумма корзины достигает этого значения. Оставьте "
+"пустым, чтобы отключить."
 
 #: src/Shipping/ShippingMethod.php:124
+msgid "Free shipping threshold counts"
+msgstr "Порог бесплатной доставки считать от"
+
+#: src/Shipping/ShippingMethod.php:129
+msgid "Cart total after discounts and coupons"
+msgstr "суммы корзины со скидками и промокодами"
+
+#: src/Shipping/ShippingMethod.php:130
+msgid "Cart total before discounts and coupons"
+msgstr "суммы корзины без скидок и промокодов"
+
+#: src/Shipping/ShippingMethod.php:132
+msgid "Which amount is compared with \"Free shipping over\"."
+msgstr "С какой суммой сравнивается значение «Бесплатная доставка от»."
+
+#: src/Shipping/ShippingMethod.php:136
 msgid "Fixed price"
 msgstr "Фиксированная цена"
 
-#: src/Shipping/ShippingMethod.php:127
-msgid "Charge this price for every rate instead of the carrier price. Leave empty to disable."
-msgstr "Брать эту цену за каждый тариф вместо цены перевозчика. Оставьте пустым, чтобы отключить."
+#: src/Shipping/ShippingMethod.php:139
+msgid ""
+"Charge this price for every rate instead of the carrier price. Leave empty "
+"to disable."
+msgstr ""
+"Брать эту цену за каждый тариф вместо цены перевозчика. Оставьте пустым, "
+"чтобы отключить."
 
-#: src/Shipping/ShippingMethod.php:132
+#: src/Shipping/ShippingMethod.php:144
 msgid "Delivery period"
 msgstr "Срок доставки"
 
-#: src/Shipping/ShippingMethod.php:134
+#: src/Shipping/ShippingMethod.php:146
 msgid "Show the estimated delivery period next to the rate name"
 msgstr "Показывать ориентировочный срок доставки рядом с названием тарифа"
 
 #. translators: %s: carrier name, e.g. CDEK
-#: src/Shipping/ShippingMethod.php:249
+#: src/Shipping/ShippingMethod.php:282
 #, php-format
 msgid "%s pickup point"
 msgstr "Пункт выдачи %s"
 
 #. translators: %s: carrier name, e.g. CDEK
-#: src/Shipping/ShippingMethod.php:252
+#: src/Shipping/ShippingMethod.php:285
 #, php-format
 msgid "%s courier"
 msgstr "Курьер %s"
@@ -1188,14 +1457,12 @@ msgstr[2] "%d дней"
 msgid "%s days"
 msgstr "%s дн."
 
-#: templates/emails/delivery.php:15
-#: templates/emails/plain/delivery.php:15
+#: templates/emails/delivery.php:15 templates/emails/plain/delivery.php:15
 #: templates/order-delivery.php:17
 msgid "Delivery"
 msgstr "Доставка"
 
-#: templates/emails/delivery.php:21
-#: templates/emails/plain/delivery.php:20
+#: templates/emails/delivery.php:21 templates/emails/plain/delivery.php:20
 #: templates/order-delivery.php:29
 msgid "Track the delivery"
 msgstr "Отследить доставку"
@@ -1203,71 +1470,3 @@ msgstr "Отследить доставку"
 #: templates/order-delivery.php:35
 msgid "Delivery history"
 msgstr "История доставки"
-
-msgid "Choose this pickup point"
-msgstr "Выбрать этот пункт выдачи"
-
-msgid "Show on map"
-msgstr "Показать на карте"
-
-msgid "Loading the map…"
-msgstr "Загружаем карту…"
-
-msgid "The map is unavailable. You can choose a point from the list."
-msgstr "Карта недоступна. Выберите пункт из списка."
-
-msgid "Please choose a delivery date and time."
-msgstr "Выберите дату и время доставки."
-
-msgid "Pickup point map"
-msgstr "Карта пунктов выдачи"
-
-msgid "OpenStreetMap (Leaflet, no key needed)"
-msgstr "OpenStreetMap (Leaflet, ключ не нужен)"
-
-msgid "Yandex Maps (API key required)"
-msgstr "Яндекс Карты (нужен API-ключ)"
-
-msgid "No map, list only"
-msgstr "Без карты, только список"
-
-msgid "OpenStreetMap loads map tiles from tile.openstreetmap.org. Yandex Maps loads the script and tiles from api-maps.yandex.ru and requires a key and acceptance of the Yandex Maps terms. If the Yandex key is empty or the script cannot be loaded, OpenStreetMap is used instead."
-msgstr "OpenStreetMap загружает плитки карты с tile.openstreetmap.org. Яндекс Карты загружают скрипт и плитки с api-maps.yandex.ru, для них нужны ключ и согласие с условиями Яндекс Карт. Если ключ Яндекса пуст, используется OpenStreetMap."
-
-msgid "Yandex Maps API key"
-msgstr "API-ключ Яндекс Карт"
-
-msgid "Key of the \"JavaScript API and HTTP Geocoder\" in the Yandex developer dashboard. In the key settings, restrict the allowed sites (HTTP Referer) to this store. The key is public: it is printed in the page source. You can also define DALLI_YANDEX_MAPS_KEY in wp-config.php."
-msgstr "Ключ «JavaScript API и HTTP Геокодер» из кабинета разработчика Яндекса. В настройках ключа ограничьте разрешённые сайты (HTTP Referer) адресом этого магазина. Ключ публичный: он виден в коде страницы. Можно также задать константу DALLI_YANDEX_MAPS_KEY в wp-config.php."
-
-msgid "Order cut-off time"
-msgstr "Время отсечки заказов"
-
-msgid "Orders placed before this time (site time zone, HH:MM) can be delivered the next day; later orders from the day after. Leave empty to use only the dates offered by Dalli."
-msgstr "Заказы, оформленные до этого времени (часовой пояс сайта, ЧЧ:ММ), можно доставить на следующий день, более поздние — со дня после. Пусто — только даты, которые предлагает Dalli."
-
-msgid "Require date and time"
-msgstr "Обязательные дата и время"
-
-msgid "Customers must choose a delivery date and time (no \"as soon as possible\" option)"
-msgstr "Покупатель обязан выбрать дату и время доставки (без варианта «как можно скорее»)"
-
-#: src/Shipping/ShippingMethod.php
-msgid "Free shipping threshold counts"
-msgstr "Порог бесплатной доставки считать от"
-
-#: src/Shipping/ShippingMethod.php
-msgid "Cart total after discounts and coupons"
-msgstr "суммы корзины со скидками и промокодами"
-
-#: src/Shipping/ShippingMethod.php
-msgid "Cart total before discounts and coupons"
-msgstr "суммы корзины без скидок и промокодов"
-
-#: src/Shipping/ShippingMethod.php
-msgid "Which amount is compared with \"Free shipping over\"."
-msgstr "С какой суммой сравнивается значение «Бесплатная доставка от»."
-
-#: src/Frontend/Checkout.php
-msgid "Enter your city to choose a pickup point."
-msgstr "Укажите город, чтобы выбрать пункт выдачи."
